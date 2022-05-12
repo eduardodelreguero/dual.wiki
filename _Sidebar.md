@@ -1,2 +1,2 @@
-> Dual para centros 
-> Dual para empresas
+* Dual para centros 
+* Dual para empresas

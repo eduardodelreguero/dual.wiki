@@ -5,12 +5,22 @@
 # Características
 * duración de los proyectos: 2 cursos académicos
 * primer trimestre de primero en el centro:
-  * para impartir PRL
+  * para impartir contenidos PRL
   * garantizar conocimientos previos de módulos duales
 
-* 33% de las horas del ciclo sin tener en cuenta el módulo FCT debe desarrollarse en la empresa
+* al menos el 33% de las horas del ciclo sin tener en cuenta el módulo FCT debe desarrollarse en la empresa
   *  2000horas - 346 horas = 1654 * 0,33 = 545,82 horas
   * 545,82horas DUAL + 346horas FCT
+
+* cada proyecto está asociado a un ciclo
+
+* Los proyectos de formación profesional dual se llevarán a cabo alternando períodos de formación en el centro educativo con uno o varios períodos de estancias formativas en una o varias empresas 
+
+* evaluación: a cargo del o la docente del módulo teniendo en cuenta la aportación de las empresas y resultado de actividades programadas
+
+* descuento horario para la persona coordinadora/tutora de 3 horas (curso 21/22)
+
+
 
 
 

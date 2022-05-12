@@ -15,6 +15,4 @@ Las programaciones de los módulos deben incluir ciertos aspectos relacionados c
 
 Ejemplo de plantilla de programación didáctica para módulo dual: PlantillaProgramDidact_ModProfDual.doc
 
-También entiendo que puede ayudar disponer de una programación didáctica elaborada, por lo que facilito una de las que hemos utilizado este curso en el IES Turaniana.
-
-PlantillaProgramDidact_ModProfDual_EJEMPLO.doc
+Ejemplo de programación didáctica del módulos del CFGS Gestores de Bases de Datos del IES Turaniana.: PlantillaProgramDidact_ModProfDual_EJEMPLO.doc

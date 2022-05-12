@@ -6,7 +6,7 @@
 * duración de los proyectos: 2 cursos académicos
 * primer trimestre de primero en el centro:
   * para impartir PRL
-  * conocimientos previos de módulos duales
+  * garantizar conocimientos previos de módulos duales
 
 * 33% de las horas del ciclo sin tener en cuenta el módulo FCT debe desarrollarse en la empresa
   *  2000horas - 346 horas = 1654 * 0,33 = 545,82 horas

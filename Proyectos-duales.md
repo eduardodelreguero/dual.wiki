@@ -20,6 +20,8 @@
 
 * descuento horario para la persona coordinadora/tutora de 3 horas (curso 21/22)
 
+* si se elige modalidad mixta, aportar criterios de selección de alumnado. Recomendable la participación de las empresas en dicha selección
+
 
 
 
